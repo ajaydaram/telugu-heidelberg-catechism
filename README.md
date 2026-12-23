@@ -18,5 +18,9 @@
 - **Backend:** Firebase (Firestore & Authentication)
 - **AI Integration:** Google Genkit (Gemini 2.5 Flash)
 
+## 🛠️ లోకల్ సెటప్ (Local Setup)
+
+ఈ ప్రాజెక్ట్‌ను మీ కంప్యూటర్‌లో రన్ చేయడానికి, భద్రతా కారణాల దృష్ట్యా కొన్ని ఎన్విరాన్మెంట్ వేరియబుల్స్ సెట్ చేయాల్సి ఉంటుంది. వివరాల కోసం రిపోజిటరీలోని డెవలప్‌మెంట్ గైడ్ చూడండి.
+
 ---
 Developed with ❤️ for the Telugu Christian Community.
