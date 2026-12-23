@@ -2,23 +2,8 @@ import type {Metadata, Viewport} from 'next';
 import './globals.css';
 import { FirebaseClientProvider } from '@/firebase';
 import { Toaster } from '@/components/ui/toaster';
-import { Mandali, Gidugu } from 'next/font/google';
 import { PWAInstallPrompt } from '@/components/pwa-install-prompt';
 import Script from 'next/script';
-
-const mandali = Mandali({
-  weight: '400',
-  subsets: ['telugu'],
-  variable: '--font-mandali',
-  display: 'swap',
-});
-
-const gidugu = Gidugu({
-  weight: '400',
-  subsets: ['telugu'],
-  variable: '--font-gidugu',
-  display: 'swap',
-});
 
 export const metadata: Metadata = {
   title: 'జ్ఞాన బోధ - హీడెల్‌బర్గ్ కాటెకిజమ్',
@@ -36,14 +21,22 @@ export const metadata: Metadata = {
     statusBarStyle: 'default',
     title: 'జ్ఞాన బోధ',
   },
+  icons: {
+    icon: [
+      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+      { url: '/icon-512.png', sizes: '512x512', type: 'image/png' },
+    ],
+    apple: [
+      { url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' },
+    ],
+  },
 };
 
 export const viewport: Viewport = {
-  themeColor: '#ffffff',
+  themeColor: '#36587d',
   width: 'device-width',
   initialScale: 1,
-  maximumScale: 1,
-  userScalable: false,
 };
 
 export default function RootLayout({
@@ -52,10 +45,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="te" className={`${mandali.variable} ${gidugu.variable}`}>
+    <html lang="te">
       <head>
         <meta charSet="utf-8" />
-        <link rel="manifest" href="/manifest.json" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Gidugu&family=Mandali&display=swap"
+          rel="stylesheet"
+        />
       </head>
       <body className="font-body antialiased selection:bg-accent selection:text-accent-foreground bg-background">
         <FirebaseClientProvider>

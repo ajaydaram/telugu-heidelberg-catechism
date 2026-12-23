@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#36587d"/>
+      <stop offset="100%" stop-color="#1e354d"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="#9ad6e3" stroke-opacity="0.28" stroke-width="6"/>
+  <!-- Open Book -->
+  <path d="M112 344 C156 322, 214 322, 256 350 C298 322, 356 322, 400 344 L400 184 C356 162, 298 162, 256 190 C214 162, 156 162, 112 184 Z" fill="#ffffff" fill-opacity="0.96"/>
+  <path d="M256 190 L256 350" stroke="#36587d" stroke-width="8" stroke-linecap="round"/>
+  <!-- Subtle page lines -->
+  <path d="M144 226 C172 216, 206 218, 232 232" stroke="#36587d" stroke-opacity="0.28" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M144 260 C172 250, 206 252, 232 266" stroke="#36587d" stroke-opacity="0.28" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M144 294 C172 284, 206 286, 232 300" stroke="#36587d" stroke-opacity="0.28" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M368 226 C340 216, 306 218, 280 232" stroke="#36587d" stroke-opacity="0.28" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M368 260 C340 250, 306 252, 280 266" stroke="#36587d" stroke-opacity="0.28" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M368 294 C340 284, 306 286, 280 300" stroke="#36587d" stroke-opacity="0.28" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- Cross Emblem above book -->
+  <rect x="245" y="76" width="22" height="84" rx="8" fill="#9ad6e3"/>
+  <rect x="220" y="100" width="72" height="22" rx="8" fill="#9ad6e3"/>
+  <!-- Bookmark ribbon -->
+  <path d="M244 350 L244 418 L256 406 L268 418 L268 350 Z" fill="#9ad6e3"/>
+</svg>

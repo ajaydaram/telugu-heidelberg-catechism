@@ -1,8 +1,7 @@
-
 "use client"
 
 import * as React from "react"
-import { LIBRARY_DATA, Category, LibraryDocument } from "@/app/lib/data/library-data"
+import { LIBRARY_DATA, Category } from "@/app/lib/data/library-data"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { cn } from "@/lib/utils"
@@ -14,10 +13,10 @@ interface LibraryBrowserProps {
 }
 
 export function LibraryBrowser({ selectedDocId, onSelect }: LibraryBrowserProps) {
-  const categories: Category[] = ["Ecumenical", "Reformed", "Lutheran", "Anglican", "Presbyterian", "Baptist", "Congregational", "Modern"]
-  
-  const getDocsByCategory = (cat: Category) => 
-    LIBRARY_DATA.filter(doc => doc.category === cat).sort((a, b) => a.year - b.year)
+  const categories: Category[] = ["Ecumenical", "Reformed", "Presbyterian", "Lutheran", "Anglican", "Baptist", "Modern"]
+
+  const getDocsByCategory = (cat: Category) =>
+    LIBRARY_DATA.filter((doc) => doc.category === cat).sort((a, b) => a.year - b.year)
 
   const getCategoryIcon = (cat: Category) => {
     switch (cat) {
@@ -51,7 +50,7 @@ export function LibraryBrowser({ selectedDocId, onSelect }: LibraryBrowserProps)
       </div>
       <ScrollArea className="flex-1">
         <div className="p-2">
-          <Accordion type="multiple" defaultValue={["Ecumenical", "Reformed"]} className="w-full">
+          <Accordion type="multiple" defaultValue={["Ecumenical", "Reformed", "Presbyterian"]} className="w-full">
             {categories.map((cat) => {
               const docs = getDocsByCategory(cat)
               if (docs.length === 0) return null
@@ -72,6 +71,7 @@ export function LibraryBrowser({ selectedDocId, onSelect }: LibraryBrowserProps)
                       {docs.map((doc) => (
                         <button
                           key={doc.id}
+                          type="button"
                           onClick={() => onSelect(doc.id)}
                           className={cn(
                             "w-full text-left px-3 py-2 rounded-md text-sm transition-all telugu-text group",
@@ -81,14 +81,11 @@ export function LibraryBrowser({ selectedDocId, onSelect }: LibraryBrowserProps)
                           )}
                         >
                           <div className="flex items-center gap-2">
-                            {doc.type === 'catechism' ? <Book className="h-3 w-3 shrink-0" /> : <Scroll className="h-3 w-3 shrink-0" />}
+                            {doc.type === "catechism" ? <Book className="h-3 w-3 shrink-0" /> : <Scroll className="h-3 w-3 shrink-0" />}
                             <span className="line-clamp-1">{doc.title_te}</span>
                           </div>
-                          <div className={cn(
-                            "text-[10px] ml-5",
-                            selectedDocId === doc.id ? "opacity-80" : "opacity-50"
-                          )}>
-                            {doc.year} AD • {doc.type === 'catechism' ? 'బోధన' : 'ప్రమాణం'}
+                          <div className={cn("text-[10px] ml-5", selectedDocId === doc.id ? "opacity-80" : "opacity-50")}>
+                            {doc.year} AD • {doc.type === "catechism" ? "బోధన" : "ప్రమాణం"}
                           </div>
                         </button>
                       ))}
