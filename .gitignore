@@ -2,7 +2,6 @@
 /node_modules
 /.pnp
 .pnp.js
-.yarn/install-state.gz
 
 # testing
 /coverage
@@ -18,17 +17,15 @@
 .DS_Store
 *.pem
 
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# local env files
-.env
+# env files (Security)
+.env*
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
+
+# Private Documentation (Security)
+LOCAL_SETUP.md
 
 # vercel
 .vercel
@@ -36,8 +33,3 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-
-# PRIVATE DOCUMENTATION (CRITICAL)
-LOCAL_SETUP.md
-backend.json
-firestore.rules

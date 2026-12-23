@@ -15,16 +15,12 @@
 - **Framework:** Next.js 15 (App Router)
 - **Styling:** Tailwind CSS & ShadCN UI
 - **Backend:** Firebase (Firestore & Authentication)
-- **AI:** Google Genkit
+- **AI Integration:** Google Genkit
 - **Deployment:** Firebase App Hosting
 
-## 🛠️ Local Development
+## 🛠️ Contribution
 
-To run this project locally, you will need to set up Firebase environment variables. Please refer to the environment variables required in the `.env.example` format.
-
-1. Clone the repository
-2. Install dependencies: `npm install`
-3. Run development server: `npm run dev`
+ఈ ప్రాజెక్ట్ తెలుగు క్రైస్తవ సమాజం కోసం ఉద్దేశించబడింది. మీరు ఏవైనా మార్పులు లేదా మెరుగుదలలు సూచించాలనుకుంటే Pull Request పంపవచ్చు.
 
 ---
 Developed for the Telugu Christian Community.
