@@ -10,7 +10,6 @@
 - **AI సెర్చ్:** మీరు అడిగే ప్రశ్నలకు కాటెకిజం నుండి సరైన సమాధానాలను వెతికి ఇచ్చే అత్యాధునిక AI సదుపాయం.
 - **విభిన్న రీడింగ్ మోడ్స్:** చదువుకోవడానికి వీలుగా Light, Dark, మరియు కంటికి హాయినిచ్చే E-Ink మోడ్స్.
 - **PWA సపోర్ట్:** యాప్‌ను మీ ఫోన్ లేదా కంప్యూటర్‌లో ఇన్‌స్టాల్ చేసుకుని ఆఫ్‌లైన్‌లో కూడా వాడుకోవచ్చు.
-- **పురోగతి ట్రాకింగ్:** మీరు ఏ ఏ పాఠాలు పూర్తి చేశారో ట్రాక్ చేసుకునే సదుపాయం.
 
 ## 🚀 సాంకేతిక వివరాలు (Tech Stack)
 
@@ -18,7 +17,6 @@
 - **Styling:** Tailwind CSS & ShadCN UI
 - **Backend:** Firebase (Firestore & Authentication)
 - **AI Integration:** Google Genkit (Gemini 2.5 Flash)
-- **Font:** Mandali & Gidugu (Google Fonts)
 
 ---
 Developed with ❤️ for the Telugu Christian Community.
